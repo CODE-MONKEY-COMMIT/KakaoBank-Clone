@@ -1,0 +1,57 @@
+@charset "UTF-8";
+/* 스크린 리더에서도 숨김 */
+.hidden {
+  display: none !important;
+}
+html {
+  overflow-y: scroll;
+}
+
+@media screen and (max-width: 1023px) {
+  html.menu-open {
+    /* overflow-y: hidden; */
+    overflow: hidden;
+  }
+}
+
+body {
+  overscroll-behavior: contain;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent; /* iOS & Android */
+}
+
+input,
+textarea,
+select,
+button {
+  -webkit-appearance: none; /* Safari 기본 스타일 제거 */
+  appearance: none;
+  font-family: 'Pretendard Variable', sans-serif !important;
+}
+@charset "UTF-8";
+@keyframes progressBar {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+html,
+body {
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: auto;
+}
+
+.wrap {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  /* overflow:hidden; */
+}
