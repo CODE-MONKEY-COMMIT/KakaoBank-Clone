@@ -78,18 +78,18 @@
       </header>
 
       <main id="main-content">
-        <section class="section main-visual">
+        <section class="visual">
           <h2>나의 첫 번째 AI 은행<br />카카오뱅크</h2>
           <a href="#main-service" class="scroll-down-btn">
             <i class="fa-solid fa-arrow-down"></i>
             <span>화면 내리기</span>
           </a>
         </section>
-        <section class="section main-service" id="main-service">
-          <div class="top-title">
+        <section class="section service" id="service">
+          <div class="service__title">
             <h2>나의 일상 속 유용한<br />금융 서비스를 만듭니다</h2>
           </div>
-          <div class="bottom-list swiper">
+          <div class="service__list swiper">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
                 <figure>
@@ -119,29 +119,29 @@
             </div>
           </div>
         </section>
-        <section class="section main-business">
-          <h2 class="title">주요 경영 정보</h2>
-          <div class="bottom-content swiper">
-            <ul class="business-list swiper-wrapper">
-              <li class="business-item swiper-slide">
+        <section class="section business">
+          <h2 class="business__title">주요 경영 정보</h2>
+          <div class="business__content swiper">
+            <ul class="business__list swiper-wrapper">
+              <li class="business__item swiper-slide">
                 <a href="#">
-                  <div class="info-area">
+                  <div class="business__info-area">
                     <h3>실적발표</h3>
                     <i class="fa-solid fa-angle-right"></i>
                   </div>
                 </a>
               </li>
-              <li class="business-item swiper-slide">
+              <li class="business__item swiper-slide">
                 <a href="#">
-                  <div class="info-area">
+                  <div class="business__info-area">
                     <h3>경영공시</h3>
                     <i class="fa-solid fa-angle-right"></i>
                   </div>
                 </a>
               </li>
-              <li class="business-item swiper-slide">
+              <li class="business__item swiper-slide">
                 <a href="#">
-                  <div class="info-area">
+                  <div class="business__info-area">
                     <h3>ESG</h3>
                     <i class="fa-solid fa-angle-right"></i>
                   </div>
@@ -155,108 +155,183 @@
           <div class="story-slide">
             <div class="story-slide__left">
               <div class="story-slide__platform">
-                <i></i>
-                <span>YOUTUBE</span>
+                <i class="fa-brands fa-youtube"></i>
+                <span>YouTube</span>
               </div>
               <div class="story-slide__text">
-                <h3>나의 첫 번째 AI 은행, 카카오뱅크</h3>
-                <p>
+                <h3 class="story-slide__heading">
+                  나의 첫 번째 AI 은행, 카카오뱅크
+                </h3>
+                <p class="story-slide__desc">
                   금융과 생활을 더 편하고 쉽게, 지금 카카오뱅크 AI를 만나보세요.
                 </p>
-                <a href="#" class="story-slide__link"></a>
+                <a href="#" class="story-slide__link">더 알아보기</a>
               </div>
               <div class="story-slide__controls">
-                <button class="btn-prev"><i>이전보기</i></button>
-                <button class="btn-next"><i>다음보기</i></button>
+                <button class="story-slide__btn story-slide__btn--prev">
+                  <i class="fa-solid fa-arrow-left"></i>이전보기
+                </button>
+                <button class="story-slide__btn story-slide__btn--next">
+                  <i class="fa-solid fa-arrow-right"></i>다음보기
+                </button>
               </div>
             </div>
-            <div class="story-slide__right">
-              <div class="story-slide__img-area">
-                <div></div>
-                <div></div>
-                <div></div>
-                <div></div>
-                <div></div>
-                <div></div>
+            <div class="story-slide__right swiper">
+              <div class="swiper-wrapper">
+                <div
+                  class="story-slide__img-area swiper-slide"
+                  style="
+                    background: url(./Images/main/story-background01.jpg)
+                      no-repeat center / cover;
+                  "
+                ></div>
+                <div
+                  class="story-slide__img-area swiper-slide"
+                  style="
+                    background: url(./Images/main/story-background02.jpg)
+                      no-repeat center / cover;
+                  "
+                ></div>
+                <div
+                  class="story-slide__img-area swiper-slide"
+                  style="
+                    background: url(./Images/main/story-background03.jpg)
+                      no-repeat center / cover;
+                  "
+                ></div>
               </div>
-              <div class="story-slide__progress-bar">
+              <div class="story-slide__progress"></div>
+              <div class="autoplay-progress">
+                <svg viewBox="0 0 48 48">
+                  <circle cx="24" cy="24" r="20"></circle>
+                </svg>
                 <span></span>
               </div>
             </div>
           </div>
         </section>
-        <section class="section main-linkgrid">
-          <ul>
-            <li class="link-item"><a href="#">금융기술연구소</a></li>
-            <li class="link-item"><a href="#">기술블로그</a></li>
-            <li class="link-item"><a href="#">카카오뱅크AD</a></li>
-            <li class="link-item"><a href="#">카카오뱅크인증서</a></li>
-            <li class="link-item"><a href="#">제휴문의</a></li>
-            <li class="link-item"><a href="#">인재영입</a></li>
+        <section class="section linkgrid">
+          <ul class="linkgrid__list">
+            <li class="linkgrid__item">
+              <a href="#" class="linkgrid__link">
+                <h3 class="linkgrid__text">금융기술연구소</h3>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </li>
+            <li class="linkgrid__item">
+              <a href="#" class="linkgrid__link">
+                <h3 class="linkgrid__text">기술블로그</h3>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </li>
+            <li class="linkgrid__item">
+              <a href="#" class="linkgrid__link">
+                <h3 class="linkgrid__text">카카오뱅크AD</h3>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </li>
+            <li class="linkgrid__item">
+              <a href="#" class="linkgrid__link">
+                <h3 class="linkgrid__text">카카오뱅크인증서</h3>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </li>
+            <li class="linkgrid__item">
+              <a href="#" class="linkgrid__link">
+                <h3 class="linkgrid__text">제휴문의</h3>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </li>
+            <li class="linkgrid__item">
+              <a href="#" class="linkgrid__link">
+                <h3 class="linkgrid__text">인재영입</h3>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </li>
           </ul>
         </section>
       </main>
 
       <footer id="footer">
-        <div class="top-area">
-          <div class="logo"></div>
-          <div class="link-area">
-            <div class="vertical-unit">
-              <div class="title">비즈니스</div>
-              <ul class="list">
-                <li><a>카카오뱅크 AD</a></li>
-                <li><a>카카오뱅크 인증서</a></li>
-                <li><a>제휴문의</a></li>
+        <div class="footer__top">
+          <div class="footer__top__logo">
+            <img src="./Images/main/logo.svg" alt="카카오뱅크 로고" />
+          </div>
+          <div class="footer-link">
+            <div class="footer-link__unit">
+              <div class="footer-link__title">비즈니스</div>
+              <ul class="footer-link__list">
+                <li><a href="">카카오뱅크 AD</a></li>
+                <li><a href="">카카오뱅크 인증서</a></li>
+                <li><a href="">제휴문의</a></li>
               </ul>
             </div>
-            <div class="vertical-unit">
-              <div class="title">기술</div>
-              <ul class="list">
-                <li><a>금융기술연구소</a></li>
-                <li><a>기술블로그</a></li>
+            <div class="footer-link__unit">
+              <div class="footer-link__title">기술</div>
+              <ul class="footer-link__list">
+                <li><a href="">금융기술연구소</a></li>
+                <li><a href="">기술블로그</a></li>
               </ul>
             </div>
-            <div class="vertical-unit">
-              <div class="title">새소식</div>
-              <ul class="list">
-                <li><a>블로그</a></li>
-                <li><a>인스타그램</a></li>
-                <li><a>유튜브</a></li>
-                <li><a>페이스북</a></li>
-                <li><a>브런치</a></li>
+            <div class="footer-link__unit">
+              <div class="footer-link__title">새소식</div>
+              <ul class="footer-link__list">
+                <li><a href="">블로그</a></li>
+                <li><a href="">인스타그램</a></li>
+                <li><a href="">유튜브</a></li>
+                <li><a href="">페이스북</a></li>
+                <li><a href="">브런치</a></li>
               </ul>
             </div>
           </div>
         </div>
 
-        <div class="bottom-area">
-          <div class="logo">
-            <span class="item"><img src="" alt="" /></span>
-            <span class="item"><img src="" alt="" /></span>
+        <div class="footer__bottom">
+          <div class="footer__bottom__logo">
+            <img src="" alt="" />
+            <img src="" alt="" />
           </div>
-          <div class="privacy-area">
-            <ul>
-              <li><a href="">모바일뱅킹 서비스 이용약관</a></li>
-              <li><a href="">전자금융거래 기본약관</a></li>
-              <li><a href="">위치기반 서비스 이용약관</a></li>
-              <li><a href="">카카오뱅크 인증서 서비스 </a></li>
-              <li><a href="">이용약관</a></li>
-              <li><a href="">전자서명인증업무준칙</a></li>
-              <li><a href="">개인정보처리방침</a></li>
-              <li><a href="">신용정보활용체제</a></li>
-              <li><a href="">영상정보처리운영방침</a></li>
-              <li><a href="">전자민원접수</a></li>
-              <li><a href="">보호금융상품등록부</a></li>
-              <li><a href="">상품공시실</a></li>
-              <li><a href="">경영공시</a></li>
+          <div class="footer-privacy">
+            <ul class="footer-privacy__list">
+              <li class="footer-privacy__item">
+                <a href="">모바일뱅킹 서비스 이용약관</a>
+              </li>
+              <li class="footer-privacy__item">
+                <a href="">전자금융거래 기본약관</a>
+              </li>
+              <li class="footer-privacy__item">
+                <a href="">위치기반 서비스 이용약관</a>
+              </li>
+              <li class="footer-privacy__item">
+                <a href="">카카오뱅크 인증서 서비스 </a>
+              </li>
+              <li class="footer-privacy__item"><a href="">이용약관</a></li>
+              <li class="footer-privacy__item">
+                <a href="">전자서명인증업무준칙</a>
+              </li>
+              <li class="footer-privacy__item">
+                <a href="">개인정보처리방침</a>
+              </li>
+              <li class="footer-privacy__item">
+                <a href="">신용정보활용체제</a>
+              </li>
+              <li class="footer-privacy__item">
+                <a href="">영상정보처리운영방침</a>
+              </li>
+              <li class="footer-privacy__item"><a href="">전자민원접수</a></li>
+              <li class="footer-privacy__item">
+                <a href="">보호금융상품등록부</a>
+              </li>
+              <li class="footer-privacy__item"><a href="">상품공시실</a></li>
+              <li class="footer-privacy__item"><a href="">경영공시</a></li>
             </ul>
-            <div class="last-text">
-              <span>(주)카카오뱅크</span>
-              <span>윤호영</span>
-              <span>사업자번호 375-88-00197</span>
-              <span>1599-3333</span>
-              <span>© KakaoBank Corp.</span>
-            </div>
+          </div>
+          <div class="footer__last-text">
+            <span>(주)카카오뱅크</span>
+            <span>윤호영</span>
+            <span>사업자번호 375-88-00197</span>
+            <span>1599-3333</span>
+            <span>© KakaoBank Corp.</span>
           </div>
         </div>
       </footer>
