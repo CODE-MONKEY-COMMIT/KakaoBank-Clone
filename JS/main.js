@@ -1,3 +1,4 @@
+// 서비스 스크롤 이펙트
 const swiper = new Swiper('.service .swiper', {
   loop: false,
   slidesPerView: 'auto',
@@ -28,6 +29,7 @@ const observer = new IntersectionObserver(
 
 observer.observe(serviceSection);
 
+// 경영 스와이퍼
 const businessSwiper = new Swiper('.business .swiper', {
   loop: false,
   slidesPerView: 'auto',
@@ -39,6 +41,8 @@ const businessSwiper = new Swiper('.business .swiper', {
   },
 });
 
+// 스토리 스와이퍼
+//텍스트 내용
 const storyData = [
   {
     platformIcon: 'fa-youtube',
@@ -65,7 +69,7 @@ const storyData = [
     link: 'https://www.facebook.com/',
   },
 ];
-
+//오른쪽 이미지영역 스와이퍼
 const storyswiper = new Swiper('.story .swiper', {
   loop: true,
   observer: true,
@@ -114,3 +118,25 @@ const storyswiper = new Swiper('.story .swiper', {
     },
   },
 });
+
+//푸터 아코디언
+const footerLinkButtons = document.querySelectorAll('.footer-link__title');
+const footerEffect = () => {
+  footerLinkButtons.forEach((footerLinkButton, ddonkkocheeze) => {
+    footerLinkButton.addEventListener('click', () => {
+      const footerIndex = ddonkkocheeze + 1;
+      console.log('asd' + footerIndex);
+      const isActive = footerLinkButton.classList.contains('active');
+      if (isActive) {
+        footerLinkButton.classList.remove('active');
+      } else {
+        footerLinkButton.classList.add('active');
+      }
+    });
+  });
+};
+footerEffect();
+
+// const footereffect = () => {
+//   if()
+// }
