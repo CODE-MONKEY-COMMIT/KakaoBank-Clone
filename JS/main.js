@@ -1,3 +1,44 @@
+//헤더 스크롤 이펙트
+const headerEffect = () => {
+  const header = document.querySelector('#header');
+  let lastScrollTop = 0;
+
+  window.addEventListener('scroll', () => {
+    const currentScroll =
+      window.pageYOffset || document.documentElement.scrollTop;
+
+    if (currentScroll > 0) {
+      header.classList.add('white_bg');
+    } else {
+      header.classList.remove('white_bg');
+    }
+
+    if (currentScroll > lastScrollTop) {
+      header.classList.add('hide');
+    } else {
+      header.classList.remove('hide');
+    }
+    lastScrollTop = currentScroll;
+  });
+};
+headerEffect();
+
+//모바일 메뉴 열고 닫기 버튼
+const menuButton = document.querySelector('.header__button');
+
+//모바일 메뉴 아코디언
+const mobileMenus = document.querySelectorAll(
+  '.header-gnb__depth1-item.has .header__depth1-text',
+);
+const mobileToggle = () => {
+  mobileMenus.forEach((mobileMenu) => {
+    mobileMenu.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+  });
+};
+mobileToggle();
+
 // 서비스 스크롤 이펙트
 const swiper = new Swiper('.service .swiper', {
   loop: false,
@@ -120,22 +161,30 @@ const storyswiper = new Swiper('.story .swiper', {
 });
 
 //푸터 아코디언
+// const footerLinkButtons = document.querySelectorAll('.footer-link__title');
+// const footerEffect = () => {
+//   footerLinkButtons.forEach((footerLinkButton) => {
+//     footerLinkButton.addEventListener('click', () => {
+//       const isActive = footerLinkButton.classList.contains('active');
+//       if (isActive) {
+//         footerLinkButton.classList.remove('active');
+//       } else {
+//         footerLinkButton.classList.add('active');
+//       }
+//     });
+//   });
+// };
+// footerEffect();
+
 const footerLinkButtons = document.querySelectorAll('.footer-link__title');
-const footerEffect = () => {
-  footerLinkButtons.forEach((footerLinkButton, ddonkkocheeze) => {
+const footerToggle = () => {
+  footerLinkButtons.forEach((footerLinkButton) => {
     footerLinkButton.addEventListener('click', () => {
-      const footerIndex = ddonkkocheeze + 1;
-      console.log('asd' + footerIndex);
-      const isActive = footerLinkButton.classList.contains('active');
-      if (isActive) {
-        footerLinkButton.classList.remove('active');
-      } else {
-        footerLinkButton.classList.add('active');
-      }
+      footerLinkButton.classList.toggle('active');
     });
   });
 };
-footerEffect();
+footerToggle();
 
 // const footereffect = () => {
 //   if()
