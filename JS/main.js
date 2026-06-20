@@ -25,6 +25,23 @@ headerEffect();
 
 //모바일 메뉴 열고 닫기 버튼
 const menuButton = document.querySelector('.header__button');
+const menuButtonIcon = document.querySelector('.header__button i');
+const menuButtonToggle = () => {
+  menuButton.addEventListener('click', () => {
+    const bodyElement = document.querySelector('body');
+    const bodyActive = bodyElement.classList.contains('menu_opened');
+    if (bodyActive) {
+      bodyElement.classList.remove('menu_opened');
+      menuButton.innerText = '메뉴 열기';
+      menuButtonIcon.className = 'fa-solid fa-bars';
+    } else {
+      bodyElement.classList.add('menu_opened');
+      menuButton.innerText = '메뉴 닫기';
+      menuButtonIcon.className = 'fa-solid fa-xmark';
+    }
+  });
+};
+menuButtonToggle();
 
 //모바일 메뉴 아코디언
 const mobileMenus = document.querySelectorAll(
